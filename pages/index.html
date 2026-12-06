@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ByteBurger – Gyorsétterem | MacMesterek</title>
+  <meta name="description" content="ByteBurger – a jövő gyorsétterme. Friss burgerek, ropogós krumpli és hűsítő italok. Mesterremek vizsgaprojekt.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ Fejléc / navigáció ============ -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Fő navigáció">
+        <a href="#home" class="brand">
+          <span class="brand-mark">🍔</span>
+          ByteBurger
+        </a>
+        <ul class="nav-links">
+          <li><a href="#home">Kezdőlap</a></li>
+          <li><a href="#rolunk">Rólunk</a></li>
+          <li><a href="#csapat">Csapat</a></li>
+          <li><a href="#menu">Menü</a></li>
+          <li><a href="#rendeles">Rendelés</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" aria-label="Menü megnyitása">☰</button>
+      </nav>
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#home">Kezdőlap</a>
+        <a href="#rolunk">Rólunk</a>
+        <a href="#csapat">Csapat</a>
+        <a href="#menu">Menü</a>
+        <a href="#rendeles">Rendelés</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ Hős szekció ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div>
+          <span class="hero-kicker">MacMesterek bemutatja</span>
+          <h1>ByteBurger.<br>A jövő gyorsétterme.</h1>
+          <p class="hero-sub">
+            Frissen sült burgerek, ropogós krumpli és hűsítő italok –
+            minden egy helyen, gyorsan és minőségben. Rendelj online pár kattintással!
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Menü megtekintése</a>
+            <a href="#rolunk" class="btn btn-outline">Ismerj meg minket</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <span class="big-burger" role="img" aria-label="Burger">🍔</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Rólunk ============ -->
+    <section class="section section-white" id="rolunk">
+      <div class="container">
+        <div class="section-head">
+          <h2>Rólunk</h2>
+          <p>A ByteBurger egy fiatalos, technológia-központú gyorsétterem-lánc, amely a friss alapanyagokat és a gyors kiszolgálást ötvözi.</p>
+        </div>
+        <div class="about-grid">
+          <article class="card feature-item">
+            <span class="fi-icon">🥩</span>
+            <div>
+              <h3>Friss alapanyagok</h3>
+              <p>Naponta frissen érkező húsok, zöldségek és pékáru – soha nem fagyasztott pogácsák.</p>
+            </div>
+          </article>
+          <article class="card feature-item">
+            <span class="fi-icon">⚡</span>
+            <div>
+              <h3>Gyors kiszolgálás</h3>
+              <p>Digitális rendelés és okos konyhai folyamatok, hogy kevesebbet várj.</p>
+            </div>
+          </article>
+          <article class="card feature-item">
+            <span class="fi-icon">🌱</span>
+            <div>
+              <h3>Mindenkinek</h3>
+              <p>Húsos és vegetáriánus opciók, hogy mindenki megtalálja a kedvencét.</p>
+            </div>
+          </article>
+          <article class="card feature-item">
+            <span class="fi-icon">📶</span>
+            <div>
+              <h3>Ingyenes Wi-Fi</h3>
+              <p>Üzleteinkben gyors, vendégbarát Wi-Fi hálózat fogad – csak fogadd el a feltételeket.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Csapat (MacMesterek) ============ -->
+    <section class="section section-cream" id="csapat">
+      <div class="container">
+        <div class="section-head">
+          <h2>A csapatunk</h2>
+          <p>Ismerd meg a MacMesterek csapatát, akik a ByteBurger hálózatát és rendszereit tervezik, építik és üzemeltetik.</p>
+        </div>
+        <div class="team-grid">
+          <article class="card team-card">
+            <div class="team-avatar">LB</div>
+            <h3 class="team-name">Lestyán Balázs</h3>
+            <p class="team-role">Vezető Hálózati Mérnök</p>
+            <p class="team-quote">„Az én feladatom a topológia létrehozása és konfigurálása"</p>
+            <ul class="team-skills">
+              <li>Cisco Routing</li>
+              <li>VLAN</li>
+              <li>IoT Szenzorok</li>
+              <li>Linux(Debian/Ubuntu)</li>
+            </ul>
+          </article>
+
+          <article class="card team-card">
+            <div class="team-avatar">EB</div>
+            <h3 class="team-name">Erdővölgyi Bendegúz</h3>
+            <p class="team-role">Rendszeradminisztrátor</p>
+            <p class="team-quote">„Az én feladatom, a gerinc kiépítése"</p>
+            <ul class="team-skills">
+              <li>Windows Server</li>
+              <li>Cisco Routing</li>
+              <li>Linux (Debian/Ubuntu)</li>
+              <li>IoT Szenzorok</li>
+              <li>Active Directory</li>
+            </ul>
+          </article>
+
+          <article class="card team-card">
+            <div class="team-avatar">SG</div>
+            <h3 class="team-name">Szabó Gergely</h3>
+            <p class="team-role">IT Támogató / Tesztelő</p>
+            <p class="team-quote">„Én felelek a Dokumentációért, tesztelésért és a kliens gépek konfigurálásáért."</p>
+            <ul class="team-skills">
+              <li>IoT Tesztelés</li>
+              <li>Kliens gépek</li>
+              <li>Dokumentáció</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Sötét jellemző sáv ============ -->
+    <section class="feature-band">
+      <div class="container">
+        <div class="section-head">
+          <h2>Számokban a ByteBurger</h2>
+          <p class="band-sub">A minőség és a gyorsaság mérhető eredményei.</p>
+        </div>
+        <div class="band-grid">
+          <div class="band-stat">
+            <div class="stat-value">25+</div>
+            <div class="stat-label">menüelem a kínálatban</div>
+          </div>
+          <div class="band-stat">
+            <div class="stat-value">~3 perc</div>
+            <div class="stat-label">átlagos várakozási idő</div>
+          </div>
+          <div class="band-stat">
+            <div class="stat-value">100%</div>
+            <div class="stat-label">friss alapanyag</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Menü ============ -->
+    <section class="section section-white" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <h2>Menü</h2>
+          <p>Válassz kedvedre a friss kínálatunkból, majd tedd a kosaradba!</p>
+        </div>
+        <div class="filter-bar" id="filterBar" role="tablist" aria-label="Kategória szűrő"></div>
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ Rendelés / kosár ============ -->
+    <section class="section order-zone section-ceramic" id="rendeles">
+      <div class="container">
+        <div class="section-head">
+          <h2>Rendelés</h2>
+          <p>Íme a kosarad tartalma. Ha kész, add le a rendelést!</p>
+        </div>
+        <div class="order-summary">
+          <div class="card order-card">
+            <h3>Rendelésed</h3>
+            <div id="orderList"></div>
+            <div class="order-total">
+              <span>Végösszeg</span>
+              <span id="orderTotal">0 Ft</span>
+            </div>
+          </div>
+          <div class="card order-card">
+            <h3>Kész vagy?</h3>
+            <p class="empty-note">A kosár a böngésződben tárolódik, így nem vesznek el a tételek.</p>
+            <button class="btn btn-primary mt-16" id="orderSubmit">Rendelés leadása</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Lábléc ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>🍔 ByteBurger</h4>
+          <p>A jövő gyorsétterme. Frissen, gyorsan, minőségben.</p>
+        </div>
+        <div>
+          <h4>Navigáció</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Kezdőlap</a></li>
+            <li><a href="#rolunk">Rólunk</a></li>
+            <li><a href="#csapat">Csapat</a></li>
+            <li><a href="#menu">Menü</a></li>
+            <li><a href="#rendeles">Rendelés</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Elérhetőség</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:info@byteburger.hu">info@byteburger.hu</a></li>
+            <li><a href="tel:+3612345678">+36 1 234 5678</a></li>
+            <li><span>1082 Budapest, Burger utca 1.</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Nyitvatartás</h4>
+          <ul class="footer-links">
+            <li><span>Hétfő–Vasárnap</span></li>
+            <li><span>10:00 – 22:00</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 ByteBurger – MacMesterek · Mesterremek 13. Hálózatos rendszergazda.
+        Ez egy statikus demó oldal, GitHub Pages-en való közzétételre. A kosár a böngészőben (localStorage) tárolódik.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ Lebegő kosár gomb ============ -->
+  <button class="cart-fab" id="cartFab" aria-label="Kosár megnyitása">
+    🛒 <span class="cart-count" id="cartCount">0</span>
+  </button>
+
+  <!-- ============ Kosár fiók ============ -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Kosár">
+    <div class="cart-head">
+      <h3>A kosarad</h3>
+      <button class="cart-close" id="cartClose" aria-label="Bezárás">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-foot">
+      <div class="cf-total">
+        <span>Végösszeg</span>
+        <span id="cartTotal">0 Ft</span>
+      </div>
+      <button class="btn btn-primary" id="checkoutBtn">Rendelés leadása</button>
+    </div>
+  </aside>
+
+  <!-- ============ Kioszk modál (termékválasztás) ============ -->
+  <div class="kiosk-overlay" id="kioskOverlay">
+    <div class="kiosk-modal" id="kioskContent"></div>
+  </div>
+
+  <!-- ============ Modál (rendelés összegzés) ============ -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modalContent"></div>
+  </div>
+
+  <script src="js/menu-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
