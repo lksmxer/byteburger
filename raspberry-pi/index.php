@@ -114,8 +114,7 @@ $guestIp = $_SERVER['REMOTE_ADDR'] ?? 'ismeretlen';
     <div class="container">
       <nav class="nav" aria-label="Fő navigáció">
         <a href="index.php?view=home" class="brand">
-          <span class="brand-mark">🍔</span>
-          ByteBurger
+          <img src="assets/images/byteburger-logo.png" alt="ByteBurger Logó" class="header-logo-img">
         </a>
         <span class="brand-tag">Vendég Portál</span>
       </nav>
@@ -193,13 +192,14 @@ $guestIp = $_SERVER['REMOTE_ADDR'] ?? 'ismeretlen';
       <!-- Csapat (MacMesterek) -->
       <div class="section section-cream" id="csapat">
         <div class="container">
+          <img src="assets/images/macmesterek-logo.png" alt="MacMesterek Logó" class="macmesterek-logo">
           <div class="section-head">
             <h2>A csapatunk</h2>
             <p>Ismerd meg a MacMesterek csapatát, akik a ByteBurger hálózatát és rendszereit tervezik, építik és üzemeltetik.</p>
           </div>
           <div class="team-grid">
             <article class="card team-card">
-              <div class="team-avatar">LB</div>
+              <img src="assets/images/csapattag1.jpg" alt="Lestyán Balázs" class="team-avatar-img">
               <h3 class="team-name">Lestyán Balázs</h3>
               <p class="team-role">Vezető Hálózati Mérnök</p>
               <p class="team-quote">„Az én feladatom a topológia létrehozása és konfigurálása"</p>
@@ -208,7 +208,7 @@ $guestIp = $_SERVER['REMOTE_ADDR'] ?? 'ismeretlen';
               </ul>
             </article>
             <article class="card team-card">
-              <div class="team-avatar">EB</div>
+              <img src="assets/images/csapattag2.jpg" alt="Erdővölgyi Bendegúz" class="team-avatar-img">
               <h3 class="team-name">Erdővölgyi Bendegúz</h3>
               <p class="team-role">Rendszeradminisztrátor</p>
               <p class="team-quote">„Az én feladatom, a gerinc kiépítése"</p>
@@ -217,7 +217,7 @@ $guestIp = $_SERVER['REMOTE_ADDR'] ?? 'ismeretlen';
               </ul>
             </article>
             <article class="card team-card">
-              <div class="team-avatar">SG</div>
+              <img src="assets/images/csapattag3.jpg" alt="Szabó Gergely" class="team-avatar-img">
               <h3 class="team-name">Szabó Gergely</h3>
               <p class="team-role">IT Támogató / Tesztelő</p>
               <p class="team-quote">„Én felelek a Dokumentációért, tesztelésért és a kliens gépek konfigurálásáért."</p>
